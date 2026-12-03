@@ -1,5 +1,7 @@
 **Important Note:**
 
+**NOW TX16S MK3 Version Available**
+
 Stick Recorder V2 is the latest and improved version of the script. The key change is that switch configuration is no longer stored in Global Variables (GV6 & GV7). Instead, settings are saved to a model-specific config file.
 
 This removes the need to manually set up global variables for each model, frees them up for other uses, and provides a more flexible foundation for future enhancements—allowing additional configuration options to be stored and expanded over time.
